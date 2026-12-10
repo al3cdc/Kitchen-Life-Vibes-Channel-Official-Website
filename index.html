@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kitchen Life Vibes</title>
+<!-- Google Fonts: Including Playfair Display for the giant WELCOME text -->
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Nunito+Sans:wght@400;600;700&family=Playfair+Display:ital,wght@0,900;1,900&display=swap" rel="stylesheet">
+<!-- If your CSS is in a separate file, link it here: -->
+<!-- <link rel="stylesheet" href="style.css"> -->
+</head>
+<body>
+<button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="sidebar">Menu</button>
+<div class="overlay" id="overlay"></div>
+<aside class="sidebar" id="sidebar">
+  <div class="brand">
+    <div class="logo-wrap">
+      <svg class="ring" viewBox="12 12 216 216" aria-hidden="true">
+        <defs>
+          <path id="ringPath" d="M28,120 a92,92 0 1,1 184,0 a92,92 0 1,1 -184,0"/>
+        </defs>
+        <circle cx="120" cy="120" r="78" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 4"/>
+        <text>
+          <textPath href="#ringPath" textLength="570" lengthAdjust="spacing">DELICIOUS EATS ✦ EASY RECIPES ✦ QUICK MEALS ✦ AFFORDABLE BITES ✦ </textPath>
+        </text>
+      </svg>
+      <div class="logo" role="img" aria-label="KLV logo"></div>
+    </div>
+  </div>
+  <nav class="nav" id="nav" aria-label="Main"></nav>
+  <div class="side-foot">
+    <a class="btn-white" href="https://youtube.com/@KitchenLifeVibes" target="_blank" rel="noopener">Subscribe</a>
+    <button class="btn-line" id="connectBtn">Connect With Us</button>
+  </div>
+</aside>
+
+<main class="content" id="content" tabindex="-1"></main>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑ Top</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" hidden>
+  <div class="modal-card">
+    <button class="modal-x" id="modalClose" aria-label="Close">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<!-- If your JS is in a separate file, link it here: -->
+<!-- <script src="script.js"></script> -->
+</body>
+</html>
